@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fragrentum</title>
+
+  <link rel="stylesheet" href="bootstrap course/css/bootstrap.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">FRAGRENTUM</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link " aria-current="page" href="#carouselExampleCaptions">Home</a>
+        <a class="nav-link" href="#product-cards">Perfumes</a>
+        <a class="nav-link" href="#footer">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+<!-- CAROUSEL -->
+<div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://i.pinimg.com/1200x/b8/28/f7/b828f779324bb7bb80b1c8792b9ef492.jpg" class="d-block w-100" alt="DESIGNER">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>DESIGNER</h5>
+        <p>Designer perfumes aren’t just worn — they’re experienced.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://oudambermusk.com/wp-content/uploads/2024/01/oud-attar.jpg" class="d-block w-100" alt="MIDDLE EASTERN">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>MIDDLE EASTERN</h5>
+        <p>Where rich oud meets timeless luxury.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://i.pinimg.com/1200x/62/83/9e/62839e59c588249a07c752e5ec59616b.jpg" class="d-block w-100" alt="NICHE">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>NICHE</h5>
+        <p>Crafted beyond trends, worn by individuality.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- SECTION TITLE -->
+<div class="container text-center my-5">
+  <h2 class="fw-bold">Trending Perfumes</h2>
+  <p class="text-muted">Handpicked fragrances loved by our community</p>
+</div>
+
+<!-- PRODUCT CARDS -->
+<div id="product-cards" class="container">
+  <div class="row g-4"> 
+    
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="card h-100">
+        <img src="bootstrap course/image2/tomford.webp" class="card-img-top" alt="TOM FORD">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Tom Ford Ombre Leather</h5>
+          <p class="card-text">Bold leather with a smooth, luxurious edge.</p>
+          <h5 class="card-title mt-auto">Rs: 3200</h5>
+          <button class="btn btn-dark w-100 mt-2" onclick="orderNow()">
+  Order Now
+</button>
+
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="card h-100">
+        <img src="bootstrap course/image2/lattafa.webp" class="card-img-top" alt="LATTAFA">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Afnan Supremacy Collector's Edition</h5>
+          <p class="card-text">Rich spicy warmth with deep amber and woody notes.</p>
+          <h5 class="card-title mt-auto">Rs: 3960</h5>
+         <button class="btn btn-dark w-100 mt-2" onclick="orderNow()">
+  Order Now
+</button>
+
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="card h-100">
+        <img src="bootstrap course/image2/hawas.webp" class="card-img-top" alt="HAWAS">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Rasasi Hawas Ice</h5>
+          <p class="card-text">Cool citrus with crisp, refreshing freshness.</p>
+          <h5 class="card-title mt-auto">Rs: 3300</h5>
+         <button class="btn btn-dark w-100 mt-2" onclick="orderNow()">
+  Order Now
+</button>
+
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="card h-100">
+        <img src="bootstrap course/image2/nishane.webp" class="card-img-top" alt="NISHANE">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Nishane Hacivat</h5>
+          <p class="card-text">Zesty citrus with warm, woody depth.</p>
+          <h5 class="card-title mt-auto">Rs: 7549</h5>
+          <button class="btn btn-dark w-100 mt-2" onclick="orderNow()">
+  Order Now
+</button>
+
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="card h-100">
+        <img src="bootstrap course/image2/versage.webp" class="card-img-top" alt="VERSACE">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Versace Eros</h5>
+          <p class="card-text">Fresh mint with warm, seductive vanilla.</p>
+          <h5 class="card-title mt-auto">Rs: 6720</h5>
+       <button class="btn btn-dark w-100 mt-2" onclick="orderNow()">
+  Order Now
+</button>
+
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="card h-100">
+        <img src="bootstrap course/image2/khamrah.webp" class="card-img-top" alt="KHAMRAH">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Lattafa Khamrah</h5>
+          <p class="card-text">Warm dates and sweet spices with rich, smoky undertones.</p>
+          <h5 class="card-title mt-auto">Rs: 2850</h5>
+         <button class="btn btn-dark w-100 mt-2" onclick="orderNow()">
+  Order Now
+</button>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer id="footer" class="bg-dark text-white pt-5">
+  <div class="container">
+    <div class="row text-center text-md-start">
+
+      <!-- Brand Info -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">FRAGRENTUM</h5>
+        <p class="small">
+          Discover premium designer, niche, and Middle Eastern fragrances
+          crafted to define your individuality.
+        </p>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-md-4 mb-4">
+        <h6 class="fw-bold">Contact Us</h6>
+        <p class="small mb-1"> Kerala, India</p>
+        <p class="small mb-1">📞 +91 8848816719</p>
+        <p class="small mb-0">✉️ support@fragrentum.com</p>
+      </div>
+
+      <!-- Social Media -->
+      <div class="col-md-4 mb-4 text-md-end text-center">
+         <a href="https://www.instagram.com/" target="_blank" class="text-white fs-4 me-3"> <i class="bi bi-instagram"></i></a> 
+        <a href="https://facebook.com/" target="_blank" class="text-white fs-4 me-3">  <i class="bi bi-facebook"></i></a>
+        <a href="https://wa.me/918848816719" target="_blank" class="text-white fs-4 me-3"> <i class="bi bi-whatsapp"></i></a>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary">
+
+    <div class="text-center small pb-3">
+      © 2026 <strong>Fragrentum</strong>. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+<script src="bootstrap course/js/bootstrap.js"></script>
+<script>
+  function orderNow() {
+    alert("✅ Ordered successfully! Thank you for shopping with FRAGRENTUM.");
+  }
+</script>
+
+</body>
+</html>

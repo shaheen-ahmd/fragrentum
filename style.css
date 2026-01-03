@@ -1,0 +1,31 @@
+
+body {
+  font-family: "Segoe UI", sans-serif;
+}
+.custom-navbar {
+  background-color: #ffffff;
+  padding: 14px 40px;
+  border-bottom: 1px solid #eaeaea;
+}
+.navbar-brand {
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #111;
+}
+.nav-link {
+  color: #555;
+  font-weight: 500;
+  margin: 0 12px;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #000;
+}
+#footer a:hover {
+  color: #d4af37;
+}
+
+
+
